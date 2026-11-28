@@ -31,7 +31,10 @@ const st=G.map(w=>Array(w.length).fill('x')),used=A.map(()=>false),whole=G.map((
 
 const spot=(i,n)=>{const r=[];if(i===0)r.push('f');if(i===n-1)r.push('l');if(i>0&&i<n-1)r.push('m'+i);return r}
 const same=(i,k)=>{const gs=spot(i,G.length);return spot(k,A.length).some(t=>gs.includes(t))}
-const twin=i=>A.findIndex((x,k)=>same(i,k))
+const twin=i=>{if(A.length===1||G.length===1)return i===0?0:-1
+if(i===0)return 0
+if(i===G.length-1)return A.length-1
+return i<A.length-1?i:-1}
 G.forEach((w,i)=>{const j=A.findIndex((x,k)=>x===w&&!used[k]&&same(i,k))
 if(j>=0){used[j]=true;whole[i]='g';st[i].fill('g')}})
 
