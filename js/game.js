@@ -146,11 +146,11 @@ if(matchMedia('(pointer:coarse)').matches)$('q').setAttribute('inputmode','none'
 // end screen and share
 
 const ICONS={
-bottle:'<path d="M26 6h12v14c0 5 10 9 10 20v38a5 5 0 0 1-5 5H21a5 5 0 0 1-5-5V40c0-11 10-15 10-20z" fill="#7a2940"/><rect x="16" y="46" width="32" height="20" fill="#d4af37"/><rect x="24" y="2" width="16" height="6" rx="2" fill="#d4af37"/>',
-mug:'<rect x="12" y="22" width="32" height="56" rx="5" fill="#e6b84a"/><path d="M44 34h8a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6h-8" fill="none" stroke="#d4af37" stroke-width="5"/><path d="M10 24c0-10 8-14 14-10 4-6 14-6 18 0 6-2 10 4 6 10z" fill="#f5e9da"/>',
-can:'<rect x="16" y="12" width="32" height="68" rx="6" fill="#d4af37"/><rect x="16" y="32" width="32" height="26" fill="#7a2940"/><rect x="20" y="8" width="24" height="6" rx="2" fill="#c9a27e"/>',
-wine:'<path d="M18 8h28c0 22-6 32-14 32S18 30 18 8z" fill="#7a2940"/><rect x="30" y="40" width="4" height="30" fill="#d4af37"/><rect x="20" y="70" width="24" height="5" rx="2" fill="#d4af37"/>',
-flute:'<path d="M24 6h16l-2 34c0 4-3 6-6 6s-6-2-6-6z" fill="#e6b84a"/><rect x="30" y="46" width="4" height="24" fill="#d4af37"/><rect x="21" y="70" width="22" height="5" rx="2" fill="#d4af37"/>'}
+bottle:'<path d="M26 6h12v14c0 5 10 9 10 20v38a5 5 0 0 1-5 5H21a5 5 0 0 1-5-5V40c0-11 10-15 10-20z" fill="#0f6b6b"/><rect x="16" y="46" width="32" height="20" fill="#ebd39b"/><rect x="24" y="2" width="16" height="6" rx="2" fill="#ebd39b"/>',
+mug:'<rect x="12" y="22" width="32" height="56" rx="5" fill="#e6b84a"/><path d="M44 34h8a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6h-8" fill="none" stroke="#ebd39b" stroke-width="5"/><path d="M10 24c0-10 8-14 14-10 4-6 14-6 18 0 6-2 10 4 6 10z" fill="#f6efe1"/>',
+can:'<rect x="16" y="12" width="32" height="68" rx="6" fill="#ebd39b"/><rect x="16" y="32" width="32" height="26" fill="#0f6b6b"/><rect x="20" y="8" width="24" height="6" rx="2" fill="#2fb7b3"/>',
+wine:'<path d="M18 8h28c0 22-6 32-14 32S18 30 18 8z" fill="#0f6b6b"/><rect x="30" y="40" width="4" height="30" fill="#ebd39b"/><rect x="20" y="70" width="24" height="5" rx="2" fill="#ebd39b"/>',
+flute:'<path d="M24 6h16l-2 34c0 4-3 6-6 6s-6-2-6-6z" fill="#e6b84a"/><rect x="30" y="46" width="4" height="24" fill="#ebd39b"/><rect x="21" y="70" width="22" height="5" rx="2" fill="#ebd39b"/>'}
 const icon=t=>`<svg viewBox="0 0 64 84" class="ico" aria-hidden="true">${ICONS[ICON[t]||'bottle']}</svg>`
 
 function shareGrid(){return guesses.map(gi=>{const{st,whole}=scoreName(D[gi].n,D[ans].n)
