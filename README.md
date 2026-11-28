@@ -29,7 +29,7 @@ Open `index.html` in a browser. No build step is needed.
 
 - `index.html`: page layout
 - `css/style.css`: styling
-- `img/logo.webp`: logo banner
+- `img/glass.webp`: martini glass in the logo
 - `js/drinks.js`: the drink list (name, brand, type, flavor, ABV, country, hint)
 - `js/game.js`: game logic
 
